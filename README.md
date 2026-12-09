@@ -1,6 +1,6 @@
 # Taller de Git
 
-Repositorio de práctica del taller de Git.
+Repositorio de práctica del taller de Git
 
 **Estudiante:** Juan diego martinez balbin 
 
